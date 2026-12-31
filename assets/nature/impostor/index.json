@@ -1,0 +1,62 @@
+{
+ "eiche_a": {
+  "farbe": "eiche_a_c.webp",
+  "normale": "eiche_a_n.webp",
+  "breite": 14.647,
+  "hoehe": 14.647,
+  "fuss": 0.0132,
+  "unterkante": -0.194,
+  "baumhoehe": 14.31,
+  "kronenbreite": 12.24
+ },
+ "fichte": {
+  "farbe": "fichte_c.webp",
+  "normale": "fichte_n.webp",
+  "breite": 16.881,
+  "hoehe": 16.881,
+  "fuss": 0.0128,
+  "unterkante": -0.216,
+  "baumhoehe": 16.5,
+  "kronenbreite": 7.47
+ },
+ "buche": {
+  "farbe": "buche_c.webp",
+  "normale": "buche_n.webp",
+  "breite": 17.623,
+  "hoehe": 17.623,
+  "fuss": 0.0126,
+  "unterkante": -0.223,
+  "baumhoehe": 17.23,
+  "kronenbreite": 9.67
+ },
+ "eiche_b": {
+  "farbe": "eiche_b_c.webp",
+  "normale": "eiche_b_n.webp",
+  "breite": 14.811,
+  "hoehe": 14.811,
+  "fuss": 0.0132,
+  "unterkante": -0.195,
+  "baumhoehe": 14.47,
+  "kronenbreite": 14.08
+ },
+ "birke": {
+  "farbe": "birke_c.webp",
+  "normale": "birke_n.webp",
+  "breite": 11.492,
+  "hoehe": 11.492,
+  "fuss": 0.0142,
+  "unterkante": -0.163,
+  "baumhoehe": 11.22,
+  "kronenbreite": 5.52
+ },
+ "junger_baum": {
+  "farbe": "junger_baum_c.webp",
+  "normale": "junger_baum_n.webp",
+  "breite": 5.087,
+  "hoehe": 5.087,
+  "fuss": 0.0196,
+  "unterkante": -0.1,
+  "baumhoehe": 4.94,
+  "kronenbreite": 3.45
+ }
+}
